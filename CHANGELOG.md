@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.7.3](https://github.com/xbglowx/vault-kv-search/compare/v0.7.2...v0.7.3) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** update module golang.org/x/term to v0.49.0 ([#251](https://github.com/xbglowx/vault-kv-search/issues/251)) ([46491ae](https://github.com/xbglowx/vault-kv-search/commit/46491ae468cc7f38825d798eeba5bbc70ab46c20))
+* **deps:** update module golang.org/x/text to v0.45.0 ([3f7947f](https://github.com/xbglowx/vault-kv-search/commit/3f7947f90923f4bf24c4e58bd10e2258477fe9ad))
+
 ## [0.7.2](https://github.com/xbglowx/vault-kv-search/compare/v0.7.1...v0.7.2) (2026-11-10)
 
 
